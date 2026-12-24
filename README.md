@@ -2,7 +2,7 @@
 
 Connect [Pintak](https://pintak.app) to your AI. Manage content reviews with your AI, from draft to sign-off.
 
-Pintak runs the whole review loop with your AI. Connect Claude, ChatGPT or another AI client through MCP, and it puts its work up for review with its questions pinned where it needs you. Comment on the exact spot, decide each point and press Submit. It makes the changes and brings back the next round. Every question and decision stays in one organized view. Great for content, legal documents and website design. Share one link, and anyone can comment with no account.
+Pintak runs the whole review loop with your AI. Connect Claude, ChatGPT or another AI client through MCP, and it puts its work up for review with its questions pinned where it needs you. Comment on the exact spot, decide each point and press Submit. It makes the changes and brings back the next round. Every question and decision stays in one organized view. Use it for anything you want reviewed, especially work that needs a detailed explanation or a visual reference: content, legal documents, website design, screenshots, PDFs and videos. Share one link, and anyone can comment with no account.
 
 This repository holds only the plugin settings for each app. They all point at Pintak's hosted MCP server:
 
