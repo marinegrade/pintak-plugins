@@ -8,7 +8,7 @@
     "url": "https://pintak.app"
   },
   "homepage": "https://pintak.app/help/connect-an-agent",
-  "repository": "https://github.com/jtoberbauer/pintak-plugins",
+  "repository": "https://github.com/marinegrade/pintak-plugins",
   "license": "MIT",
   "keywords": [
     "pintak",

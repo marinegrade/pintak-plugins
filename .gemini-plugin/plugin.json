@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "description": "Manage content reviews with your AI, from draft to sign-off. Pintak runs the whole review loop with your AI.",
   "author": {"name": "Marinegrade", "email": "hello@marinegrade.io", "url": "https://pintak.app"},
-  "repository": "https://github.com/jtoberbauer/pintak-plugins",
+  "repository": "https://github.com/marinegrade/pintak-plugins",
   "homepage": "https://pintak.app/help/connect-an-agent",
   "license": "MIT",
   "keywords": ["pintak", "mcp", "design-review", "feedback", "content-review", "productivity"],

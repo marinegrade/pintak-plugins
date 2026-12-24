@@ -17,7 +17,7 @@ You sign in to Pintak and press Allow the first time. No API key needed.
 | App | How |
 |---|---|
 | Claude (claude.ai, Desktop) | Settings → Connectors → Add custom connector, paste the URL above |
-| Claude Code | `claude mcp add --transport http pintak https://pintak.app/api/mcp`, then `/mcp` → Authenticate. Or `/plugin install pintak --marketplace jtoberbauer/pintak-plugins` |
+| Claude Code | `claude mcp add --transport http pintak https://pintak.app/api/mcp`, then `/mcp` → Authenticate. Or `/plugin install pintak --marketplace marinegrade/pintak-plugins` |
 | ChatGPT | Settings → Apps & Connectors → Advanced settings → Developer mode → Create, paste the URL above, choose OAuth |
 | Cursor, VS Code | The Add to Cursor and Add to VS Code buttons in Pintak, Settings → Agents |
 | Gemini, Antigravity | Install this repository as a plugin |
