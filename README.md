@@ -2,7 +2,7 @@
 
 Connect [Pintak](https://pintak.app) to your AI. Manage content reviews with your AI, from draft to sign-off.
 
-Pintak fixes the feedback loop on anything, from anyone. Share your thoughts on a screenshot, web page, PDF, video, email or document: click the exact spot and say what you think. One link, no account needed. Your AI can use it too: it can create a review from its own work, point out where it needs you, answer comments, make the changes and bring back the next round. It hears when you comment. Every comment is tracked until it's done.
+Pintak runs the whole review loop with your AI. Connect Claude, ChatGPT or another AI client through MCP, and it puts its work up for review with its questions pinned where it needs you. Comment on the exact spot, decide each point and press Submit. It makes the changes and brings back the next round. Every question and decision stays in one organized view. Great for content, legal documents and website design. Share one link, and anyone can comment with no account.
 
 This repository holds only the plugin settings for each app. They all point at Pintak's hosted MCP server:
 
