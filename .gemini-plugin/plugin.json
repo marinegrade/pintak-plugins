@@ -1,0 +1,12 @@
+{
+  "name": "pintak",
+  "displayName": "Pintak",
+  "version": "1.0.0",
+  "description": "Manage content reviews with your AI, from draft to sign-off. Your AI can use it too: it can create a review from its own work, answer comments, make the changes and bring back the next round.",
+  "author": {"name": "Marinegrade", "email": "hello@marinegrade.io", "url": "https://pintak.app"},
+  "repository": "https://github.com/jtoberbauer/pintak-plugins",
+  "homepage": "https://pintak.app/help/connect-an-agent",
+  "license": "MIT",
+  "keywords": ["pintak", "mcp", "design-review", "feedback", "content-review", "productivity"],
+  "mcpServers": "./.mcp.json"
+}

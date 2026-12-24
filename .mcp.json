@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "pintak": { "type": "http", "url": "https://pintak.app/api/mcp" }
+  }
+}
